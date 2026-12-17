@@ -45,7 +45,7 @@
 
 | 方向       | 仓库                                                                                            | 内容                             |
 | ---------- | ----------------------------------------------------------------------------------------------- | -------------------------------- |
-| 新成员培训 | [control-new-member-training](https://github.com/HITCRT-Control/control-new-member-training)     | 新成员培训、机构验证与实践练习   |
+| 新成员培训 | [control-new-member-training](https://github.com/HITCRT-Control/control-new-member-training)     | 新成员培训、机构验证与实践练习（私有）   |
 | 历年项目   | [control-old-2026-archive](https://github.com/HITCRT-Control/control-old-2026-archive)           | 2026 赛季 R1/R2 代码归档         |
 | 赛季研发   | [control-ros2-2027-competition](https://github.com/HITCRT-Control/control-ros2-2027-competition) | 2027 赛季 R1/R2 比赛代码（私有） |
 
