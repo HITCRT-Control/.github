@@ -6,6 +6,7 @@
 
 <details>
 <summary>HITCRT 队员合影</summary>
+  
 ![HITCRT 队员与机器人在 ROBOCON 现场合影](assets/all_team.jpeg)
 
 </details>
