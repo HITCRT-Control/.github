@@ -4,7 +4,11 @@
 <p align="center">ROBOCON  /  Code  /  Experiments  /  Knowledge</p>
 <p align="center"><em>极限犹可突破，至臻亦不可止。</em></p>
 
+<details>
+<summary>HITCRT 队员合影</summary>
 ![HITCRT 队员与机器人在 ROBOCON 现场合影](assets/all_team.jpeg)
+
+</details>
 
 <p align="center">
   <a href="#关于控制组">关于控制组</a> ·
